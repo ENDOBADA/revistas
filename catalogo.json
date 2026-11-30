@@ -53,6 +53,10 @@
     {
       "n": 6,
       "fecha": "2026-11-23"
+    },
+    {
+      "n": 7,
+      "fecha": "2026-11-30"
     }
   ],
   "numeros": [
@@ -413,6 +417,52 @@
       "archivo": "numeros/fichas-20261123.html",
       "artifact": "f47e2154-c594-49b9-a4c4-e6c4815e6819",
       "edicion": 6
+    },
+    {
+      "id": "ia-20261130",
+      "serie": "ia",
+      "fecha": "2026-11-30",
+      "numero": "23–30 nov",
+      "titulo": "Revista IA · semana del 23 de noviembre",
+      "periodo": "23–30 de noviembre de 2026",
+      "temas": [
+        "ChatGPT no sabe qué diente tiene la lesión periapical",
+        "Character.AI quiere subastar los chats de 21 millones de cuentas",
+        "GPT-6.2 Sol llega al chat; GPT-5.6 Sol se retira el 23 de diciembre",
+        "Las fichas de Gemini Notebook ahora incluyen imágenes y cronómetro"
+      ],
+      "tags": [
+        "herramientas",
+        "modelos",
+        "odontología",
+        "regulación"
+      ],
+      "archivo": "numeros/ia-20261130.html",
+      "artifact": "898948ea-cbf1-4e32-9a70-4c72a1f4ebda",
+      "edicion": 7
+    },
+    {
+      "id": "fichas-20261130",
+      "serie": "fichas",
+      "fecha": "2026-11-30",
+      "numero": "Semana 30 nov",
+      "titulo": "Fichas de endodoncia · semana del 30 de noviembre",
+      "periodo": "Lo publicado del 23 al 30 de noviembre de 2026",
+      "temas": [
+        "La ESE fija posición sobre las discoloraciones de origen endodóntico",
+        "Ante una pulpitis grave, el paciente mira el precio, luego el éxito",
+        "Quelación continua con HEDP: sólida en laboratorio, sin datos de curación",
+        "Láser antes del MTA en pulpotomía: menos dolor el primer día"
+      ],
+      "tags": [
+        "pulpa vital",
+        "dolor postoperatorio",
+        "regeneración",
+        "irrigación"
+      ],
+      "archivo": "numeros/fichas-20261130.html",
+      "artifact": "dd40de2a-2544-4f5e-a0d9-689a2c8161df",
+      "edicion": 7
     }
   ]
 }
