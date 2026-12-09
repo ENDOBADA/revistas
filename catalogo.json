@@ -57,6 +57,10 @@
     {
       "n": 7,
       "fecha": "2026-11-30"
+    },
+    {
+      "n": 8,
+      "fecha": "2026-12-07"
     }
   ],
   "numeros": [
@@ -463,6 +467,75 @@
       "archivo": "numeros/fichas-20261130.html",
       "artifact": "dd40de2a-2544-4f5e-a0d9-689a2c8161df",
       "edicion": 7
+    },
+    {
+      "id": "actual-20261201",
+      "serie": "actual",
+      "fecha": "2026-12-01",
+      "numero": "Nº 3",
+      "titulo": "Actualización Endo · 1 de diciembre",
+      "periodo": "Del 15 de noviembre al 1 de diciembre de 2026",
+      "temas": [
+        "84.320 dientes endodonciados en la sanidad pública: el 77 % sigue en boca a los 15 años",
+        "Trasplante intraalveolar para fracturas corono-radiculares: 39 de 42 dientes conservados",
+        "Predecir el resultado de una endodoncia desde la periapical preoperatoria: todavía no",
+        "Ocho chatbots frente a la guía S3 de la ESE: aciertan en lo claro, flojean en lo dudoso"
+      ],
+      "tags": [
+        "reconstrucción",
+        "traumatología",
+        "IA",
+        "pronóstico"
+      ],
+      "archivo": "numeros/actual-20261201.html",
+      "artifact": "027bc6fa-f6b1-4331-9c5c-e88707e43f97",
+      "edicion": 7
+    },
+    {
+      "id": "ia-20261207",
+      "serie": "ia",
+      "fecha": "2026-12-07",
+      "numero": "30 nov–7 dic",
+      "titulo": "Revista IA · semana del 30 de noviembre",
+      "periodo": "30 de noviembre–7 de diciembre de 2026",
+      "temas": [
+        "Dots: ChatGPT hace recados por ti, también en Europa",
+        "Gemini 4 Live: voz más rápida y traducción en directo",
+        "IA para pérdida ósea periodontal: detecta mucho, acierta irregular",
+        "AI Act: marcado obligatorio y veto a las apps de «desnudar»"
+      ],
+      "tags": [
+        "herramientas",
+        "modelos",
+        "odontología",
+        "regulación"
+      ],
+      "archivo": "numeros/ia-20261207.html",
+      "artifact": "484df2ae-a117-4df7-9edc-eec37d9fcbe9",
+      "edicion": 8
+    },
+    {
+      "id": "fichas-20261207",
+      "serie": "fichas",
+      "fecha": "2026-12-07",
+      "numero": "Semana 7 dic",
+      "titulo": "Fichas de endodoncia · semana del 7 de diciembre",
+      "periodo": "Lo publicado del 30 de noviembre al 7 de diciembre de 2026",
+      "temas": [
+        "L-PRF en microcirugía: sin beneficio claro en el hueso cortical al año",
+        "SWEEPS y PIPS: menos dolor el primer día, curación similar al año",
+        "Sulfato férrico o cianoacrilato: hemostasia comparable en microcirugía",
+        "Limas separadas: Gates o F3 modificada como plataforma, retirada similar (ex vivo)"
+      ],
+      "tags": [
+        "microcirugía",
+        "dolor postoperatorio",
+        "instrumento fracturado",
+        "irrigación"
+      ],
+      "archivo": "numeros/fichas-20261207.html",
+      "artifact": "ddf0ed8d-7593-4359-845f-46ee04c786d3",
+      "edicion": 8
     }
   ]
 }
