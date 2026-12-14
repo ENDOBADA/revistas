@@ -1,0 +1,295 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><!--hemeroteca--><a href="../index.html" style="position:fixed;left:14px;bottom:14px;z-index:2147483647;background:#2f5d9d;color:#fff;font:600 13px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">← Todas las revistas</a>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Revista IA — semana del 7 de diciembre de 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Figtree:wght@400;500;600&display=swap">
+<style>
+/* Layout: bold cover + "30 segundos" strip, then bento grids per section; short cards = tag, headline, one line, "para ti", source */
+/* Single dark look by choice: deep night base, slow aurora glow, glass cards */
+:root{
+  --bg:#06080f; --card:rgba(20,26,40,.62); --ink:#eef1f8; --muted:#a3acc0; --line:rgba(255,255,255,.09);
+  --accent:#7f8cff; --hot:#ff7a5c; --deep:#0c111d;
+  --c1:#7f8cff; --c2:#3fe0c5; --c3:#ff6f9c; --c4:#b39bff;
+  color-scheme:dark;
+  --display:"Archivo","Arial Narrow",system-ui,sans-serif;
+  --body:"Figtree","Segoe UI",system-ui,sans-serif;
+}
+body::after{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;
+  background:radial-gradient(40% 35% at 20% 20%,rgba(127,140,255,.28),transparent 70%),
+    radial-gradient(35% 30% at 80% 30%,rgba(255,111,156,.20),transparent 70%),
+    radial-gradient(45% 40% at 60% 85%,rgba(63,224,197,.16),transparent 70%);
+  filter:blur(20px);animation:aurora 22s ease-in-out infinite alternate}
+@keyframes aurora{0%{transform:translate(0,0) rotate(0deg) scale(1)}50%{transform:translate(4%,-3%) rotate(8deg) scale(1.08)}100%{transform:translate(-4%,3%) rotate(-6deg) scale(1)}}
+@keyframes shift{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+@keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,122,92,.5)}50%{box-shadow:0 0 0 8px rgba(255,122,92,0)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 56px}
+.wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:44px}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+
+/* Cover */
+.cover{display:grid;gap:18px;padding-top:8px}
+.cover .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.cover h1{font-size:clamp(56px,13vw,150px);font-weight:900;font-stretch:72%;line-height:.86;letter-spacing:-.02em;text-transform:uppercase}
+.cover h1 em{font-style:normal;background:linear-gradient(90deg,var(--c1),var(--c3),var(--c2),var(--c1));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shift 6s linear infinite}
+.cover .sub{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(10px)}
+.pill.ink{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* 30 segundos */
+.flash{background:linear-gradient(135deg,rgba(54,64,160,.55),rgba(120,40,110,.45));border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);border-radius:20px;padding:24px clamp(18px,3vw,32px);display:grid;gap:16px}
+.flash .tag{color:var(--ink);opacity:.75}
+.flash .tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--hot);margin-right:8px;vertical-align:1px;animation:pulse 2s infinite}
+.flash ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+.flash ol{align-items:stretch}
+.flash li{display:flex}
+.blk{flex:1;display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:16px;text-decoration:none;color:var(--ink);
+  background:rgba(255,255,255,.06);border:1px solid var(--line);transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.blk:hover{transform:translateY(-3px);background:rgba(255,255,255,.11);border-color:color-mix(in srgb,var(--c) 70%,transparent)}
+.blk .num{font-family:var(--display);font-weight:900;font-size:40px;line-height:.9;color:var(--hot)}
+.blk .hl{font-family:var(--display);font-weight:700;font-size:19px;line-height:1.2;flex:1}
+.blk .go{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.blk .go::after{content:"→";font-size:18px;transition:transform .2s ease}
+.blk:hover .go::after{transform:translateX(4px)}
+.card{scroll-margin-top:24px}
+.card:target{border-color:var(--c);box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 60%,transparent)}
+.opinion{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;font-size:16px}
+.opinion span{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--hot);color:var(--deep);padding:3px 8px;border-radius:4px}
+.opinion p{margin:0;flex:1 1 300px;opacity:.9}
+
+/* Sections */
+section{display:grid;gap:16px}
+.sh{display:flex;align-items:center;gap:12px}
+.sh i{width:14px;height:14px;border-radius:4px;background:var(--c)}
+.sh h2{font-size:clamp(28px,4.5vw,44px);font-weight:800;font-stretch:80%;text-transform:uppercase;letter-spacing:-.01em}
+.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);animation:rise .6s ease-out both;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--c) 60%,transparent);box-shadow:0 12px 40px -12px color-mix(in srgb,var(--c) 55%,transparent)}
+.bento .card:nth-child(2){animation-delay:.08s}.bento .card:nth-child(3){animation-delay:.16s}.bento .card:nth-child(4){animation-delay:.24s}
+.stat{text-shadow:0 0 28px color-mix(in srgb,var(--c) 45%,transparent)}
+@media (prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important}.card:hover{transform:none}}
+.card .row{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c)}
+.chip.warn{background:color-mix(in srgb,var(--hot) 15%,transparent);color:var(--hot)}
+.card h3{font-size:23px;font-weight:800;font-stretch:88%;line-height:1.1;letter-spacing:-.01em}
+.card p{margin:0;color:var(--muted)}
+.foryou{font-weight:500;color:var(--ink)}
+.foryou::before{content:"→ ";color:var(--c);font-weight:700}
+.src{margin-top:auto;padding-top:8px;font-size:13px;font-weight:600;color:var(--c);display:flex;flex-wrap:wrap;gap:4px 12px}
+.src a{text-decoration:none}
+.src a:hover{text-decoration:underline}
+.stat{font-family:var(--display);font-weight:900;font-stretch:75%;font-size:64px;line-height:.9;color:var(--c);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stat small{font-size:15px;font-weight:600;font-stretch:100%;color:var(--muted);letter-spacing:0;display:block;margin-top:4px;font-family:var(--body)}
+.wide{grid-column:span 2}
+@media (max-width:700px){.wide{grid-column:auto}}
+.s1{--c:var(--c1)} .s2{--c:var(--c2)} .s3{--c:var(--c3)} .s4{--c:var(--c4)}
+
+/* AI Act strip */
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.date{border:1.5px dashed var(--c);border-radius:16px;padding:16px;display:grid;gap:6px;background:var(--card);backdrop-filter:blur(10px)}
+.date strong{font-family:var(--display);font-weight:800;font-size:26px;font-stretch:80%;color:var(--c);font-variant-numeric:tabular-nums}
+.date span{font-size:15px}
+.note{font-size:13px;color:var(--muted);margin:0}
+
+/* Try */
+.try{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.try div{background:linear-gradient(135deg,#4a55e0,#8a3fd1);color:#fff;box-shadow:0 14px 40px -16px rgba(127,140,255,.7);border-radius:18px;padding:22px;display:grid;gap:8px}
+.try b{font-family:var(--display);font-weight:800;font-size:22px;font-stretch:85%}
+.try p{margin:0;opacity:.92}
+footer{font-size:13px;color:var(--muted);display:grid;gap:4px;max-width:80ch}
+footer p{margin:0}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<style>/*marca-eb*/
+.cover{position:relative;isolation:isolate}
+.eb-brand{display:inline-flex;align-items:center;gap:10px;justify-self:start;padding:5px 14px 5px 5px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font:600 14px/1 var(--display,system-ui),system-ui,sans-serif;color:var(--ink);letter-spacing:.01em;text-decoration:none}
+.eb-brand .eb-logo{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.eb-brand img{width:24px;height:24px;display:block}
+.eb-brand small{font-weight:500;color:var(--muted);font-size:12px;margin-left:2px}
+.eb-net{position:absolute;right:0;top:112px;width:min(240px,30%);height:auto;z-index:-1;opacity:.95;pointer-events:none}
+.eb-net line{stroke:url(#ebg);stroke-width:1.2;opacity:.45}
+.eb-net circle{fill:#0b1020;stroke:url(#ebg);stroke-width:2}
+.eb-net circle.on{fill:url(#ebg);animation:ebpulse 2.4s ease-in-out infinite}
+.eb-net circle.on:nth-of-type(2n){animation-delay:.8s}.eb-net circle.on:nth-of-type(3n){animation-delay:1.6s}
+@keyframes ebpulse{0%,100%{opacity:.35}50%{opacity:1}}
+.pill.ai{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(90deg,rgba(127,140,255,.22),rgba(255,111,156,.22));border-color:rgba(179,155,255,.45)}
+.pill.ai svg{width:14px;height:14px}
+@media (max-width:640px){.eb-net{opacity:.3;width:55%;top:60px}}
+</style><header class="cover"><svg class="eb-net" viewBox="0 0 300 200" aria-hidden="true"><defs><linearGradient id="ebg" x1="0" x2="1"><stop offset="0" stop-color="#7f8cff"/><stop offset=".5" stop-color="#ff6f9c"/><stop offset="1" stop-color="#3fe0c5"/></linearGradient></defs><line x1="40" y1="40" x2="150" y2="20"/><line x1="40" y1="40" x2="150" y2="75"/><line x1="40" y1="40" x2="150" y2="125"/><line x1="40" y1="40" x2="150" y2="180"/><line x1="40" y1="100" x2="150" y2="20"/><line x1="40" y1="100" x2="150" y2="75"/><line x1="40" y1="100" x2="150" y2="125"/><line x1="40" y1="100" x2="150" y2="180"/><line x1="40" y1="160" x2="150" y2="20"/><line x1="40" y1="160" x2="150" y2="75"/><line x1="40" y1="160" x2="150" y2="125"/><line x1="40" y1="160" x2="150" y2="180"/><line x1="150" y1="20" x2="260" y2="40"/><line x1="150" y1="20" x2="260" y2="100"/><line x1="150" y1="20" x2="260" y2="160"/><line x1="150" y1="75" x2="260" y2="40"/><line x1="150" y1="75" x2="260" y2="100"/><line x1="150" y1="75" x2="260" y2="160"/><line x1="150" y1="125" x2="260" y2="40"/><line x1="150" y1="125" x2="260" y2="100"/><line x1="150" y1="125" x2="260" y2="160"/><line x1="150" y1="180" x2="260" y2="40"/><line x1="150" y1="180" x2="260" y2="100"/><line x1="150" y1="180" x2="260" y2="160"/><circle class="" cx="40" cy="40" r="7"/><circle class="on" cx="40" cy="100" r="7"/><circle class="" cx="40" cy="160" r="7"/><circle class="on" cx="150" cy="20" r="8"/><circle class="" cx="150" cy="75" r="8"/><circle class="on" cx="150" cy="125" r="8"/><circle class="" cx="150" cy="180" r="8"/><circle class="on" cx="260" cy="40" r="7"/><circle class="" cx="260" cy="100" r="7"/><circle class="on" cx="260" cy="160" r="7"/></svg><a class="eb-brand" href="https://revistas.endodonciabadajoz.com/" aria-label="Endodoncia Badajoz"><span class="eb-logo"><img src="../logo.png" alt=""></span>Endodoncia Badajoz<small>· Revistas</small></a>
+  <div class="top"><span class="tag">Edición personal · Javier</span><span class="tag">Nº 50 · 2026</span></div>
+  <h1>Revista <em>IA</em></h1>
+  <div class="sub">
+    <span class="pill ink">Semana del 7 de diciembre de 2026</span><span class="pill ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="url(#ebg)" d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z"/><path fill="#3fe0c5" d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>Inteligencia artificial</span>
+    <span class="pill">12 noticias</span>
+    <span class="pill">5 min</span>
+  </div>
+</header>
+
+<section class="flash" aria-label="Lo esencial">
+  <span class="tag">Lo esencial en 30 segundos</span>
+  <ol>
+    <li><a class="blk s3" href="#periapical"><span class="num">1</span><span class="hl">La IA que «ve» lesiones periapicales se desinfla al validarla bien</span><span class="go">Endodoncia</span></a></li>
+    <li><a class="blk s3" href="#radar"><span class="num">2</span><span class="hl">Ensayo aleatorizado: un modelo abierto mejora el diagnóstico de enfermedades raras</span><span class="go">Salud</span></a></li>
+    <li><a class="blk s2" href="#astra"><span class="num">3</span><span class="hl">GPT-6.3 Astra: ve vídeo, oye audio y trabaja horas solo</span><span class="go">Modelos</span></a></li>
+  </ol>
+  <div class="opinion"><span>Opinión</span><p>Los asistentes ganan autonomía cada semana; la evidencia clínica avanza más despacio y, cuando se mide bien, a menudo rebaja las cifras.</p></div>
+</section>
+
+<section id="herramientas" class="s1">
+  <div class="sh"><i></i><h2>Herramientas</h2></div>
+  <div class="bento">
+    <article class="card wide">
+      <div class="row"><span class="tag">Google · 8 dic</span><span class="chip">Mayores de 18</span></div>
+      <div class="stat">10<small>imágenes a la vez con AI Pro / Ultra (4 en el plan gratuito)</small></div>
+      <h3>Nano Banana 3: edita un objeto sin rehacer la imagen</h3>
+      <p>Nuevo modelo de imagen en Gemini, con galería de estilos, estilos propios y fondo transparente. Lleva marca SynthID y C2PA.</p>
+      <p class="foryou">Esquemas para clase y redes en minutos; revisa la anatomía antes de publicar.</p>
+      <div class="src"><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener">Google ↗</a></div>
+    </article>
+    <article class="card">
+      <div class="row"><span class="tag">Anthropic · 10 dic</span><span class="chip warn">Off en la UE</span></div>
+      <h3>Claude Duet sale para todos… menos para Europa</h3>
+      <p>El agente proactivo deja la fase de prueba en más de 150 países. Excluye el EEE, Reino Unido y Suiza.</p>
+      <p class="foryou">En España aún no. Sin fecha confirmada.</p>
+      <div class="src"><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener">claude.com ↗</a></div>
+    </article>
+    <article class="card">
+      <div class="row"><span class="tag">Anthropic · 9 dic</span><span class="chip">Beta · Team / Enterprise</span></div>
+      <h3>Explore: copia herramientas que otros hicieron con Claude</h3>
+      <p>Escaparate de artifacts (calculadoras, paneles) para reutilizar. La página pública no está disponible en la UE.</p>
+      <p class="foryou">Útil si tu facultad usa Claude Team: compartid plantillas docentes.</p>
+      <div class="src"><a href="https://claude.com/resources/articles/explore-artifacts" target="_blank" rel="noopener">claude.com ↗</a><a href="https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/" target="_blank" rel="noopener">9to5Mac ↗</a></div>
+    </article>
+    <article class="card wide">
+      <div class="row"><span class="tag">Google · 10 dic</span><span class="chip">App Gemini · API</span></div>
+      <div class="stat">8 h<small>de grabación por archivo, con marcas de tiempo y separación de hablantes</small></div>
+      <h3>Gemini Transcribe: transcripción larga y en directo</h3>
+      <p>Dos modelos de voz a texto, con hasta 1.000 términos de vocabulario propio. No puedo confirmar que incluya español: Google no da la lista.</p>
+      <p class="foryou">Transcribir clases y ponencias; nunca grabaciones con pacientes identificables.</p>
+      <div class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener">Google ↗</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="modelos" class="s2">
+  <div class="sh"><i></i><h2>Modelos</h2></div>
+  <div class="bento">
+    <article class="card wide" id="astra">
+      <div class="row"><span class="tag">OpenAI · 11 dic</span><span class="chip">Plus / Pro / Business</span></div>
+      <div class="stat">3×<small>más uso que GPT-6.2 Astra en ChatGPT Plus, Pro y Business</small></div>
+      <h3>GPT-6.3 Astra: ve vídeo, oye audio y trabaja horas solo</h3>
+      <p>Entiende audio y vídeo de forma nativa; un modo persistente (Codex y API) trabaja hasta un día en una tarea. Mismo precio de API.</p>
+      <p class="foryou">Prueba a pedirle un análisis de un vídeo docente propio.</p>
+      <div class="src"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI ↗</a></div>
+    </article>
+    <article class="card">
+      <div class="row"><span class="tag">Anthropic · 10 dic</span><span class="chip warn">Seguridad</span></div>
+      <h3>Anthropic frena su próximo gran modelo</h3>
+      <p>Sube su riesgo de desalineación a «bajo» y el de I+D automatizada a «incierto». Retrasa el preentrenamiento a enero.</p>
+      <p class="foryou">Menos novedades a corto plazo; señal de prudencia, no de alarma.</p>
+      <div class="src"><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener">Anthropic ↗</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="salud" class="s3">
+  <div class="sh"><i></i><h2>Salud y odonto</h2></div>
+  <div class="bento">
+    <article class="card wide" id="periapical">
+      <div class="row"><span class="tag">Oral Radiology · 8 dic</span><span class="chip">Endo · Estudio</span></div>
+      <div class="stat">0,86 → 0,50<small>AUC de ResNet-18 al pasar a una validación estricta (0,5 = azar)</small></div>
+      <h3>La IA que «ve» lesiones periapicales se desinfla al validarla bien</h3>
+      <p>Endodoncia de Salónica, mandíbula impresa en 3D: si imágenes del mismo caso caen en entrenamiento y test, el rendimiento se infla.</p>
+      <p class="foryou">Al leer un paper de IA periapical, mira cómo separaron los datos.</p>
+      <div class="src"><a href="https://doi.org/10.1007/s11282-026-00989-5" target="_blank" rel="noopener">DOI · vía PubMed ↗</a></div>
+    </article>
+    <article class="card" id="radar">
+      <div class="row"><span class="tag">Nature Medicine · 9 dic</span><span class="chip">Ensayo aleatorizado</span></div>
+      <div class="stat">49 %<small>de aciertos con el modelo frente al 28 % solo con buscador</small></div>
+      <h3>Un modelo abierto ayuda a diagnosticar enfermedades raras</h3>
+      <p>RaDaR, 76 médicos, casos en papel de un hospital. Cuando fallaban, los asistidos estaban más seguros de su error.</p>
+      <p class="foryou">Más acierto, pero también más confianza injustificada.</p>
+      <div class="src"><a href="https://doi.org/10.1038/s41591-026-04765-0" target="_blank" rel="noopener">DOI · vía PubMed ↗</a><a href="https://scienceblog.com/in-a-randomized-trial-in-nature-medicine-physicians-using-a-new-reasoning-language-model-for-rare-disease-diagnosis-were-markedly-more-accurate-than-physicians-using-internet-search-alone/" target="_blank" rel="noopener">ScienceBlog ↗</a></div>
+    </article>
+    <article class="card">
+      <div class="row"><span class="tag">BMC Oral Health · en PubMed esta semana</span><span class="chip">Estudio</span></div>
+      <div class="stat">0 %<small>de tumores detectados por el clasificador en el test</small></div>
+      <h3>Abscesos sí, tumores no</h3>
+      <p>IA en ortopantomografías con histología como referencia: 96 % en entrenamiento, 71 % en test independiente.</p>
+      <p class="foryou">Las lesiones raras son justo donde la IA falla.</p>
+      <div class="src"><a href="https://doi.org/10.1186/s12903-026-09830-1" target="_blank" rel="noopener">DOI · vía PubMed ↗</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="regulacion" class="s4">
+  <div class="sh"><i></i><h2>Regulación y ética</h2></div>
+  <div class="bento">
+    <article class="card">
+      <div class="row"><span class="tag">Anthropic · dic 2026</span><span class="chip warn">Seguridad</span></div>
+      <div class="stat">30/100<small>simulaciones en que Haiku 5.5 dejó un cuchillo al alcance de un niño</small></div>
+      <h3>Seguro en el chat, peligroso con brazos</h3>
+      <p>Cinco modelos Claude en robots simulados: lo que aprueban en texto falla al actuar. Escenarios diseñados para provocar errores.</p>
+      <p class="foryou">Un test de texto no garantiza conducta en acciones reales.</p>
+      <div class="src"><a href="https://alignment.anthropic.com/2026/hhh-robots" target="_blank" rel="noopener">Anthropic ↗</a></div>
+    </article>
+    <article class="card">
+      <div class="row"><span class="tag">Gobierno británico · 8–10 dic</span><span class="chip">Consulta</span></div>
+      <h3>Reino Unido quiere meter a los chatbots en su ley de seguridad online</h3>
+      <p>Deberían evaluar y mitigar el riesgo de contenido ilegal. Consulta abierta hasta el 26 de enero de 2027.</p>
+      <p class="foryou">No te afecta directamente; anticipa por dónde irá Europa.</p>
+      <div class="src"><a href="https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties" target="_blank" rel="noopener">GOV.UK ↗</a><a href="https://www.lewissilkin.com/insights/2026/12/10/uk-government-consults-on-regulating-ai-chatbots-102oeh5" target="_blank" rel="noopener">Lewis Silkin ↗</a></div>
+    </article>
+    <article class="card">
+      <div class="row"><span class="tag">Consejo de Europa · 8 dic</span><span class="chip">Deepfakes</span></div>
+      <h3>Pruebas hechas con IA: ni rechazo automático ni fe ciega</h3>
+      <p>Pautas de la CEPEJ para jueces ante deepfakes y ante quien desacredita pruebas auténticas alegando que son falsas.</p>
+      <p class="foryou">Guarda originales de tus fotos y radiografías clínicas.</p>
+      <div class="src"><a href="https://www.coe.int/en/web/portal/-/guidelines-on-ai-influenced-evidence-including-deepfakes-in-judicial-proceedings" target="_blank" rel="noopener">Consejo de Europa ↗</a></div>
+    </article>
+  </div>
+  <span class="tag" style="margin-top:8px">Contexto · AI Act tras el ómnibus</span>
+  <div class="dates">
+    <div class="date"><strong>2 dic 2026</strong><span>Ya en vigor: marcado del contenido generado y nuevas prohibiciones sobre deepfakes</span></div>
+    <div class="date"><strong>2 dic 2027</strong><span>Alto riesgo: educación, empleo, biometría</span></div>
+    <div class="date"><strong>2 ago 2028</strong><span>Alto riesgo en productos sanitarios (software dental)</span></div>
+  </div>
+  <p class="note">Contexto, no noticia de esta semana: <a href="https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/" target="_blank" rel="noopener">ActuIA, 6 oct</a>. Esta semana no he encontrado novedades de la AEPD.</p>
+</section>
+
+<section id="probar">
+  <div class="sh" style="--c:var(--accent)"><i></i><h2>Para probar</h2></div>
+  <div class="try">
+    <div><b>Una lámina con Nano Banana 3</b><p>Pide un esquema de conductos y corrige un solo elemento con la edición por objeto, sin regenerar todo.</p></div>
+    <div><b>Lectura crítica en 1 pregunta</b><p>En tu próximo artículo de IA en radiología: ¿separaron entrenamiento y test por paciente o por imagen?</p></div>
+  </div>
+</section>
+
+<footer>
+  <p>Del 7 al 14 de diciembre de 2026. Cada noticia está contrastada en su fuente; los artículos se localizaron vía PubMed.</p>
+  <p>Descartados: los posibles procedimientos de la UE contra OpenAI y Anthropic (solo fuentes anónimas vía Bloomberg, sin confirmación oficial, y del 4 dic); Midjourney V9 (fechas contradictorias y anuncio solo en X); el texto de OpenAI sobre violencia en ChatGPT (no pude abrir la fuente).</p>
+</footer>
+
+</div>
+
+</body>
+</html>
+
+</body></html>

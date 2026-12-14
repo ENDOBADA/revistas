@@ -61,6 +61,10 @@
     {
       "n": 8,
       "fecha": "2026-12-07"
+    },
+    {
+      "n": 9,
+      "fecha": "2026-12-14"
     }
   ],
   "numeros": [
@@ -536,6 +540,51 @@
       "archivo": "numeros/fichas-20261207.html",
       "artifact": "ddf0ed8d-7593-4359-845f-46ee04c786d3",
       "edicion": 8
+    },
+    {
+      "id": "ia-20261214",
+      "serie": "ia",
+      "fecha": "2026-12-14",
+      "numero": "7–14 dic",
+      "titulo": "Revista IA · semana del 7 de diciembre",
+      "periodo": "7–14 de diciembre de 2026",
+      "temas": [
+        "Nano Banana 3: edita un objeto sin rehacer la imagen",
+        "GPT-6.3 Astra: ve vídeo, oye audio y trabaja horas solo",
+        "La IA que «ve» lesiones periapicales se desinfla al validarla bien",
+        "Reino Unido quiere meter a los chatbots en su ley de seguridad online"
+      ],
+      "tags": [
+        "herramientas",
+        "modelos",
+        "odontología",
+        "regulación"
+      ],
+      "archivo": "numeros/ia-20261214.html",
+      "artifact": "a951f9d0-4641-450b-91c8-a43b3a962dcd",
+      "edicion": 9
+    },
+    {
+      "id": "fichas-20261214",
+      "serie": "fichas",
+      "fecha": "2026-12-14",
+      "numero": "Semana 14 dic",
+      "titulo": "Fichas de endodoncia · semana del 14 de diciembre",
+      "periodo": "Lo publicado del 7 al 14 de diciembre de 2026",
+      "temas": [
+        "Inflamasomas: por qué una lesión apical puede persistir con pocas bacterias",
+        "Eliminación selectiva de caries: funciona por menos bacterias y sellado, la pulpa apenas se ha estudiado",
+        "Pulpotomía en temporales: los agentes «naturales» rinden peor en la radiografía; el MTA, el más consistente",
+        "Fractura radicular horizontal: obturar todo con silicato cálcico reparte mejor las tensiones (modelo)"
+      ],
+      "tags": [
+        "periodontitis apical",
+        "pulpa vital",
+        "traumatología"
+      ],
+      "archivo": "numeros/fichas-20261214.html",
+      "artifact": "fd34295b-75ff-4fb6-bc62-c0e73fedb6cf",
+      "edicion": 9
     }
   ]
 }
